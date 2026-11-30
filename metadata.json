@@ -1,0 +1,6 @@
+{
+  "name": "Amigo Secreto",
+  "description": "Aplicativo de sorteio de amigo secreto com painel administrativo para cadastro de participantes e revelação individual segura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
